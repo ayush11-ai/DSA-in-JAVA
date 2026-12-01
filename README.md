@@ -18,6 +18,7 @@
 | [0283-move-zeroes](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0283-move-zeroes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0877-stone-game) |
+| [0904-fruit-into-baskets](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 ## Two Pointers
 |  |
@@ -46,6 +47,7 @@
 | [0001-two-sum](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0268-missing-number) |
+| [0904-fruit-into-baskets](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0904-fruit-into-baskets) |
 ## Math
 |  |
 | ------- |
@@ -127,6 +129,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
 | ------- |
