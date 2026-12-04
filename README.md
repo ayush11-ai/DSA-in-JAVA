@@ -17,6 +17,7 @@
 | [0268-missing-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0283-move-zeroes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0643-maximum-average-subarray-i](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0643-maximum-average-subarray-i) |
 | [0877-stone-game](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0977-squares-of-a-sorted-array) |
@@ -137,6 +138,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0424-longest-repeating-character-replacement) |
+| [0643-maximum-average-subarray-i](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
