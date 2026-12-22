@@ -16,6 +16,7 @@
 | [0217-contains-duplicate](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0287-find-the-duplicate-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0713-subarray-product-less-than-k) |
@@ -35,6 +36,7 @@
 | [0141-linked-list-cycle](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0283-move-zeroes](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0977-squares-of-a-sorted-array) |
@@ -109,6 +111,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
@@ -116,6 +119,7 @@
 | ------- |
 | [0231-power-of-two](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0371-sum-of-two-integers) |
 ## String Matching
 |  |
@@ -169,4 +173,9 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
