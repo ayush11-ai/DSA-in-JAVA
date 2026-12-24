@@ -41,6 +41,7 @@
 | [0141-linked-list-cycle](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0202-happy-number) |
+| [0234-palindrome-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0344-reverse-string) |
@@ -157,6 +158,7 @@
 | ------- |
 | [0206-reverse-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0234-palindrome-linked-list) |
 ## Sliding Window
 |  |
 | ------- |
@@ -182,6 +184,7 @@
 | [0141-linked-list-cycle](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0876-middle-of-the-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -202,4 +205,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0075-sort-colors) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/ayush11-ai/DSA-in-JAVA/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
